@@ -11,6 +11,7 @@ def find_max_min(numbers):
         tuple: (max_value, min_value)
     """
     # Write your solution here
+    return (max(numbers), min(numbers))
 
 
 def reverse_list(items):
@@ -23,7 +24,8 @@ def reverse_list(items):
         list: Reversed list
     """
     # Write your solution here
-
+    reversed_list = [items[i] for i in range(len(items) - 1, -1, -1)]
+    return reversed_list
 
 def list_statistics(numbers):
     """Calculate basic statistics for a list of numbers.
@@ -35,6 +37,8 @@ def list_statistics(numbers):
         dict: Dictionary with sum, average, count
     """
     # Write your solution here
+    dict_stats = {"sum": sum(numbers), "average": sum(numbers) / len(numbers) if numbers else 0, "count": len(numbers)}
+    return dict_stats
 
 
 def flatten_nested_list(nested_list):
@@ -47,6 +51,7 @@ def flatten_nested_list(nested_list):
         list: Flattened list
     """
     # Write your solution here
+    return [item for sublist in nested_list for item in sublist]
 
 
 if __name__ == "__main__":
