@@ -17,6 +17,16 @@ def parse_config_file(file_path):
     pattern = r'^([A-Z_][A-Z0-9_:${}]*)\s*=\s*"([^"]*(?:\\[\s\S]*?)*)"'
 
     """
+    with open(file_path, 'r', encoding='utf-8') as file:
+        lines = file.readlines()
+        dict_result = {}
+        for line in lines:
+            if line.count('=') == 1:
+                key, value = line.split('=', 1)
+                key = key.strip()
+                value = value.strip().strip('"')
+                dict_result[key] = value
+    return dict_result
 
 
 if __name__ == "__main__":
