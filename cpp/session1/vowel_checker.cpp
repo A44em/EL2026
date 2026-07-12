@@ -5,7 +5,14 @@ bool isVowel(char letter) {
   // write your solution here...
   // Hint: Check if the letter is 'a', 'e', 'i', 'o', 'u' (both uppercase and
   // lowercase)
-  return false;
+  if (letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' ||
+      letter == 'u' || letter == 'A' || letter == 'E' || letter == 'I' ||
+      letter == 'O' || letter == 'U') {
+    return true;
+  }
+  else {
+    return false;
+  }
 }
 
 int main() {
